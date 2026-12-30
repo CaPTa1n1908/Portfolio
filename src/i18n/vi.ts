@@ -38,7 +38,7 @@ export const vi: Copy = {
     title: 'Giới thiệu',
     portrait: 'Ảnh chân dung Châu Phi Trường',
     text: [
-      'Mình đã tham gia bốn sản phẩm, mỗi sản phẩm giải một bài toán khác nhau: chấm điểm bài thuyết trình, theo dõi phụ tùng giữa các chi nhánh, lên lộ trình học tiếng Anh và duyệt claim.',
+      'Mình đã làm năm sản phẩm, mỗi sản phẩm giải một bài toán khác nhau: chấm điểm bài thuyết trình, theo dõi phụ tùng giữa các chi nhánh, lên lộ trình học tiếng Anh, duyệt claim và giúp một tiệm nail giới thiệu dịch vụ, bảng giá.',
       'Mình dùng React và TypeScript nhiều nhất. Mình cũng làm việc với Node.js, Express.js, tích hợp API và tối ưu truy vấn, nên khi có lỗi có thể lần từ màn hình tới tận server.',
       'Mình đang tìm vị trí fresher để được góp sức vào sản phẩm thực tế và học hỏi thêm qua công việc. Mình đang hướng đến trở thành full-stack engineer.',
     ],
@@ -64,8 +64,22 @@ export const vi: Copy = {
     work: 'Phần việc của mình',
     stack: 'Công nghệ sử dụng',
     noLinks: 'Dự án outsource nên không công khai mã nguồn và bản demo.',
-    links: { demo: 'Xem demo', code: 'GitHub', frontend: 'Mã nguồn frontend', backend: 'Mã nguồn backend' },
+    links: { site: 'Xem trang web', demo: 'Xem demo', code: 'GitHub', frontend: 'Mã nguồn frontend', backend: 'Mã nguồn backend' },
     items: {
+      lavish: {
+        tagline: 'Website cho một tiệm nail ở Stockton, California.',
+        period: '04/2026',
+        team: 'Làm một mình',
+        overview: 'Lavish Nails & Spa cần một nơi để khách xem dịch vụ, giá và giờ mở cửa trước khi gọi. Mình làm trang bằng tiếng Anh và tiếng Việt, hiện đang chạy trên tên miền riêng của tiệm.',
+        shot: 'Trang chủ Lavish Nails & Spa với mặt tiền tiệm, số điện thoại và các bộ móng gần đây',
+        work: [
+          'Làm trang chủ và bốn trang dịch vụ, hiển thị tốt trên mọi màn hình, có giao diện sáng, tối và hai ngôn ngữ.',
+          'Gom toàn bộ dịch vụ và giá vào một file có kiểu dữ liệu rõ ràng, sửa giá một chỗ là cả trang cập nhật.',
+          'Hiển thị tiệm đang mở hay đóng cửa theo giờ California, dù khách xem từ đâu.',
+          'Chỉ tải trang dịch vụ khi khách mở và tải video khi cuộn tới, ảnh và video lưu trên Cloudinary.',
+          'Thêm tiêu đề từng trang, sitemap và thông tin tiệm cho công cụ tìm kiếm, kèm test cho giờ mở cửa và giá.',
+        ],
+      },
       orator: {
         tagline: 'AI nhận xét, giúp bạn thuyết trình tốt hơn.',
         period: '01/2026 – 04/2026',

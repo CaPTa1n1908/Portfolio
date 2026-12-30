@@ -4,7 +4,7 @@ import { Picture } from './ui';
 
 const stock = [92, 118, 80, 134, 106, 34, 122, 96];
 
-const art: Record<ProjectId, ReactNode> = {
+const art: Partial<Record<ProjectId, ReactNode>> = {
   // Presentation analytics feeding a score dial
   orator: (
     <>

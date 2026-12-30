@@ -38,7 +38,7 @@ export function Projects({ onOpen }: { onOpen: (p: Project) => void }) {
         {projects.map((p) => {
           const text = t.items[p.id];
           return (
-            <li key={p.id} className="project" hidden={!matches(p, filter)} data-reveal data-cursor="view" onPointerMove={tilt}>
+            <li key={p.id} className="project" data-featured={p.featured && ''} hidden={!matches(p, filter)} data-reveal data-cursor="view" onPointerMove={tilt}>
               <div className="project-cover"><div className="project-cover-inner"><ProjectCover project={p} /></div></div>
               <div className="project-info">
                 <h3>

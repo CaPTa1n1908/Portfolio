@@ -77,6 +77,12 @@
 .project-metric { margin-top: 0.35rem; font-weight: 650; color: var(--primary); }
 .project .tags { grid-row: 5; align-content: start; margin-top: 0.9rem; }
 
+@media (min-width: 821px) {
+  .project[data-featured] { grid-column: 1 / -1; grid-row: auto; grid-template: auto / minmax(0, 1.4fr) minmax(0, 1fr); align-items: center; gap: clamp(1.5rem, 3vw, 2.75rem); }
+  .project[data-featured] .project-info { grid-row: auto; grid-template-rows: none; margin-top: 0; }
+  .project[data-featured] .tags { grid-row: auto; }
+}
+
 /* Cover illustrations */
 .cover-art { width: 100%; height: 100%; --c-main: #2563d9; --c-soft: #a3bfea; --c-panel: #f6f9fc; --c-deep: #0d2f86; }
 [data-theme='dark'] .cover-art { --c-main: #4f96f5; --c-soft: #3461b0; --c-panel: #0d1c3d; --c-deep: #2563d9; }

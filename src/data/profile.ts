@@ -12,7 +12,7 @@ export const profile = {
 };
 
 export const factValues = [
-  { value: 4, suffix: '' },
+  { value: 5, suffix: '' },
   { value: 33, suffix: '+' },
   { value: 3, suffix: '' },
 ];

@@ -1,6 +1,6 @@
 export type Category = 'AI' | 'Full-stack';
-export type ProjectId = 'orator' | 'evcare' | 'quizlingo' | 'claim';
-export type LinkKind = 'demo' | 'code' | 'frontend' | 'backend';
+export type ProjectId = 'lavish' | 'orator' | 'evcare' | 'quizlingo' | 'claim';
+export type LinkKind = 'site' | 'demo' | 'code' | 'frontend' | 'backend';
 
 /** Language-neutral project facts. Descriptions live in src/i18n/. */
 export interface Project {
@@ -11,11 +11,23 @@ export interface Project {
   metric?: number;
   stack: string[];
   links: { kind: LinkKind; href: string }[];
+  /** Spans the full row, picture beside text. */
+  featured?: boolean;
   /** Shown on the card and in the details. Without one, the card falls back to an illustration. */
   screenshot?: { src: string; width: number; height: number };
 }
 
 export const projects: Project[] = [
+  {
+    id: 'lavish',
+    title: 'Lavish Nails & Spa',
+    role: 'Developer',
+    categories: [],
+    stack: ['React.js', 'TypeScript', 'TailwindCSS', 'Framer Motion', 'React Router', 'Vite', 'Vitest', 'Cloudinary', 'Netlify'],
+    links: [{ kind: 'site', href: 'https://lavishnailsstockton.beauty/' }],
+    screenshot: { src: '/images/lavish.jpg', width: 1671, height: 940 },
+    featured: true,
+  },
   {
     id: 'orator',
     title: 'OratorAI',

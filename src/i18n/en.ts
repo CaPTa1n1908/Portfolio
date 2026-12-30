@@ -93,7 +93,7 @@ export const en: Copy = {
     title: 'About',
     portrait: 'Portrait of Chau Phi Truong',
     text: [
-      'I’ve worked on four products with real workflows behind them: scoring a talk, tracking parts across service centres, planning English lessons, and getting a claim approved.',
+      'I’ve worked on five products with real workflows behind them: scoring a talk, tracking parts across service centres, planning English lessons, getting a claim approved, and helping a nail salon show its services and prices.',
       'React and TypeScript are what I use most. I also work in Node.js and Express.js, integrate APIs and tune database queries, so I can follow a problem from the screen to the server.',
       'I’m looking for a fresher position where I can contribute to real products and keep learning on the job. My goal is to become a full-stack engineer.',
     ],
@@ -118,8 +118,22 @@ export const en: Copy = {
     work: 'What I did',
     stack: 'Built with',
     noLinks: 'Outsourced project, with no public code or demo.',
-    links: { demo: 'Live demo', code: 'GitHub', frontend: 'Frontend code', backend: 'Backend code' },
+    links: { site: 'Visit website', demo: 'Live demo', code: 'GitHub', frontend: 'Frontend code', backend: 'Backend code' },
     items: {
+      lavish: {
+        tagline: 'A website for a nail salon in Stockton, California.',
+        period: 'Apr 2026',
+        team: 'Solo project',
+        overview: 'Lavish Nails & Spa needed one place where clients can check services, prices and opening hours before they call. I built the site in English and Vietnamese, and it is live on the salon’s own domain.',
+        shot: 'Lavish Nails & Spa home page with the salon storefront, phone number and recent nail sets',
+        work: [
+          'Built the home page and four service pages, responsive, with light and dark themes and two languages.',
+          'Kept the whole service menu in one typed file, so a price is changed once and updates everywhere.',
+          'Showed whether the salon is open right now, using California time wherever the visitor is.',
+          'Loaded service pages only when opened and work clips only when they come into view, with media served by Cloudinary.',
+          'Added page titles, a sitemap and business data for search engines, and tests for opening hours and prices.',
+        ],
+      },
       orator: {
         tagline: 'AI feedback for people who present.',
         period: 'Jan 2026 to Apr 2026',
