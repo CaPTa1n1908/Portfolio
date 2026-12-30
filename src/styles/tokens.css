@@ -1,0 +1,57 @@
+:root {
+  color-scheme: light;
+  --bg: #e0e9f7;
+  --band: #cfdcf2;
+  --surface: #f4f8fe;
+  --ink: #0b1730;
+  --muted: #43536f;
+  --hairline: rgba(6, 48, 119, 0.18);
+  --field-line: rgba(17, 24, 35, 0.5);
+  --primary: #1746c7;
+  --primary-dark: #0b2f94;
+  --accent: #4cd7f6;
+  --soft: #bdd0ee;
+  --button-from: var(--primary);
+  --button-to: var(--primary-dark);
+  --on-primary: #ffffff;
+  --glow: rgba(76, 170, 255, 0.45);
+  --trace: rgba(23, 70, 199, 0.15);
+  --packet: #1d5cff;
+  --packet-warm: #0891b2;
+  /* The contact area is dark in both themes. */
+  --trace-deep: rgba(110, 160, 255, 0.17);
+  --packet-deep: #4cd7f6;
+  --packet-warm-deep: #ffd08a;
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --display: 'Familjen Grotesk Variable', 'Segoe UI', sans-serif;
+  --mono: 'JetBrains Mono Variable', Consolas, monospace;
+  --body: 'Manrope Variable', 'Segoe UI', sans-serif;
+  --gutter: clamp(1.25rem, 4vw, 4rem);
+  --radius: 12px;
+}
+
+/* .deep reuses the dark palette for the contact area in both themes. */
+:root[data-theme='dark'],
+.deep {
+  color-scheme: dark;
+  --bg: #0d1c3d;
+  --band: #12264F;
+  --surface: #1A3265;
+  --ink: #e8effb;
+  --muted: #adbfe0;
+  --hairline: rgba(220, 232, 251, 0.17);
+  --field-line: rgba(238, 241, 247, 0.42);
+  --primary: #6db1ff;
+  --primary-dark: #2563d9;
+  --accent: #bfe6ff;
+  --soft: #213e7c;
+  /* The gradient ends lighter than primary-dark so dark text keeps AA contrast. */
+  --button-from: #6db1ff;
+  --button-to: #3fd3f2;
+  --on-primary: #040b1a;
+  --glow: rgba(76, 170, 255, 0.28);
+  --trace: rgba(110, 160, 255, 0.17);
+  --packet: #4cd7f6;
+  --packet-warm: #ffd08a;
+}
