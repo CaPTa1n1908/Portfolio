@@ -19,7 +19,7 @@ export interface Copy {
   view: string;
   hero: { status: string; greeting: string; intro: string; projects: string; cv: string };
   code: { aboutFile: string; hobbyFile: string; born: string; based: string; school: string; english: string; openTo: string; sports: string[]; games: string[]; other: string[] };
-  about: { title: string; portrait: string; text: string[]; facts: string[] };
+  about: { title: string; portrait: string; text: string[] };
   skills: { title: string; groups: { title: string; note: string }[]; names?: Record<string, string> };
   projects: {
     title: string;
@@ -97,7 +97,6 @@ export const en: Copy = {
       'React and TypeScript are what I use most. I also work in Node.js and Express.js, integrate APIs and tune database queries, so I can follow a problem from the screen to the server.',
       'I’m looking for a fresher position where I can contribute to real products and keep learning on the job. My goal is to become a full-stack engineer.',
     ],
-    facts: ['projects built', 'screens and interfaces', 'teams of five'],
   },
   skills: {
     title: 'Skills',
@@ -121,9 +120,9 @@ export const en: Copy = {
     links: { site: 'Visit website', demo: 'Live demo', code: 'GitHub', frontend: 'Frontend code', backend: 'Backend code' },
     items: {
       lavish: {
-        tagline: 'A website for a nail salon in Stockton, California.',
+        tagline: 'Landing page for a nail salon in Stockton, California.',
         period: 'Apr 2026',
-        team: 'Solo project',
+        team: 'Personal project',
         overview: 'Lavish Nails & Spa needed one place where clients can check services, prices and opening hours before they call. I built the site in English and Vietnamese, and it is live on the salon’s own domain.',
         shot: 'Lavish Nails & Spa home page with the salon storefront, phone number and recent nail sets',
         work: [

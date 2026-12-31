@@ -28,7 +28,7 @@ export const vi: Copy = {
     born: '19/08/2003',
     based: 'TP. Hồ Chí Minh',
     school: 'Đại học FPT',
-    english: 'Dùng được trong công việc',
+    english: 'Giao tiếp trong công việc',
     openTo: 'Vị trí fresher',
     sports: ['Đá banh', 'Gym', 'Bơi', 'Cầu lông', 'Chạy bộ'],
     games: ['Game thể thao', 'Game đồng đội', 'Game giải đố'],
@@ -42,7 +42,6 @@ export const vi: Copy = {
       'Mình dùng React và TypeScript nhiều nhất. Mình cũng làm việc với Node.js, Express.js, tích hợp API và tối ưu truy vấn, nên khi có lỗi có thể lần từ màn hình tới tận server.',
       'Mình đang tìm vị trí fresher để được góp sức vào sản phẩm thực tế và học hỏi thêm qua công việc. Mình đang hướng đến trở thành full-stack engineer.',
     ],
-    facts: ['dự án đã làm', 'màn hình và giao diện', 'nhóm 5 người'],
   },
   skills: {
     title: 'Kỹ năng',
@@ -67,9 +66,9 @@ export const vi: Copy = {
     links: { site: 'Xem trang web', demo: 'Xem demo', code: 'GitHub', frontend: 'Mã nguồn frontend', backend: 'Mã nguồn backend' },
     items: {
       lavish: {
-        tagline: 'Website cho một tiệm nail ở Stockton, California.',
+        tagline: 'Landing page cho một tiệm nail ở Stockton, California.',
         period: '04/2026',
-        team: 'Làm một mình',
+        team: 'Dự án cá nhân',
         overview: 'Lavish Nails & Spa cần một nơi để khách xem dịch vụ, giá và giờ mở cửa trước khi gọi. Mình làm trang bằng tiếng Anh và tiếng Việt, hiện đang chạy trên tên miền riêng của tiệm.',
         shot: 'Trang chủ Lavish Nails & Spa với mặt tiền tiệm, số điện thoại và các bộ móng gần đây',
         work: [

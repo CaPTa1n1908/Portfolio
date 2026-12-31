@@ -1,7 +1,6 @@
-import { factValues } from '../data/profile';
 import { useLang } from '../i18n';
 import { cssVars } from '../motion/core';
-import { Counter, Picture, SectionHeading } from '../components/ui';
+import { Picture, SectionHeading } from '../components/ui';
 
 export function About() {
   const t = useLang().copy.about;
@@ -16,14 +15,6 @@ export function About() {
         </div>
         <div className="about-text">
           {t.text.map((p, i) => <p key={i} data-reveal style={cssVars({ '--i': i })}>{p}</p>)}
-          <ul className="facts">
-            {factValues.map((f, i) => (
-              <li key={i} data-reveal style={cssVars({ '--i': i })}>
-                <Counter value={f.value} suffix={f.suffix} />
-                <span>{t.facts[i]}</span>
-              </li>
-            ))}
-          </ul>
         </div>
       </div>
     </section>

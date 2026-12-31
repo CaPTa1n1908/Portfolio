@@ -13,7 +13,7 @@ function RoleSlot({ ready }: { ready: boolean }) {
     if (!ready || prefersReduced()) return;
     const id = setInterval(() => {
       if (!document.hidden) setIndex((i) => (i + 1) % count);
-    }, 2800);
+    }, 3500);
     return () => clearInterval(id);
   }, [ready, count]);
   return (
